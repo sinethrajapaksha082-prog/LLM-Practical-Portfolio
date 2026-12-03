@@ -1,0 +1,49 @@
+[
+  {
+    "question": "Can I visit the shop on a Sunday?",
+    "reference": "Closed on Sunday",
+    "required_terms": [
+      "closed",
+      "Sunday"
+    ]
+  },
+  {
+    "question": "How long can I return a product with my receipt?",
+    "reference": "14 days",
+    "required_terms": [
+      "14 days"
+    ]
+  },
+  {
+    "question": "How much to deliver in Colombo?",
+    "reference": "LKR 500",
+    "required_terms": [
+      "500"
+    ]
+  },
+  {
+    "question": "Can a student get a discount?",
+    "reference": "5 percent with valid student ID",
+    "required_terms": [
+      "5",
+      "student ID"
+    ]
+  },
+  {
+    "question": "Is accidental damage covered by warranty?",
+    "reference": "Accidental damage is excluded",
+    "required_terms": [
+      "accidental",
+      "excluded"
+    ]
+  },
+  {
+    "question": "How long do refunds take?",
+    "reference": "5 to 7 working days",
+    "required_terms": [
+      "5",
+      "7",
+      "working days"
+    ]
+  }
+]

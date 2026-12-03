@@ -1,0 +1,56 @@
+{
+  "name": "University assistant tool gateway - sandbox read only",
+  "nodes": [
+    {
+      "id": "085df6f5-51c6-4426-9d53-2f54d65cd0c6",
+      "name": "University Tool Webhook",
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 2,
+      "position": [
+        0,
+        0
+      ],
+      "parameters": {
+        "httpMethod": "POST",
+        "path": "university-tools",
+        "responseMode": "lastNode",
+        "options": {}
+      }
+    },
+    {
+      "id": "81b1056d-5887-414b-b665-c94758b8af44",
+      "name": "Execute Local Tool (read only)",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        300,
+        0
+      ],
+      "parameters": {
+        "method": "POST",
+        "url": "http://host.docker.internal:8000/tool",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify({tool: $json.body.tool, args: $json.body.args, approve: false}) }}",
+        "options": {}
+      }
+    }
+  ],
+  "connections": {
+    "University Tool Webhook": {
+      "main": [
+        [
+          {
+            "node": "Execute Local Tool (read only)",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "active": false
+}

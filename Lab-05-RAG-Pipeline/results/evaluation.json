@@ -1,0 +1,193 @@
+{
+  "corpus": "fictional demo handbook; not university records",
+  "summary": {
+    "tfidf": {
+      "recall_at_5": 1,
+      "rr": 1.0,
+      "latency_ms": 0.4883702499896003
+    },
+    "hybrid": {
+      "recall_at_5": 1,
+      "rr": 1.0,
+      "latency_ms": 0.4836393750053958
+    }
+  },
+  "details": [
+    {
+      "mode": "tfidf",
+      "question": "When does the library close?",
+      "reference": "6 PM",
+      "source": "demo_handbook.txt",
+      "section": "[Library]",
+      "rank": 1,
+      "recall_at_5": 1,
+      "rr": 1.0,
+      "latency_ms": 0.8205429999748048
+    },
+    {
+      "mode": "tfidf",
+      "question": "What are the core computing modules?",
+      "reference": "Programming Fundamentals, Database Systems, Computer Networks and Software Engineering",
+      "source": "demo_handbook.txt",
+      "section": "[Computing]",
+      "rank": 1,
+      "recall_at_5": 1,
+      "rr": 1.0,
+      "latency_ms": 0.52364700002272
+    },
+    {
+      "mode": "tfidf",
+      "question": "When do applications close?",
+      "reference": "30 June",
+      "source": "demo_handbook.txt",
+      "section": "[Admissions]",
+      "rank": 1,
+      "recall_at_5": 1,
+      "rr": 1.0,
+      "latency_ms": 0.41681699997297983
+    },
+    {
+      "mode": "tfidf",
+      "question": "How do I pay tuition?",
+      "reference": "bank transfer",
+      "source": "demo_handbook.txt",
+      "section": "[Finance]",
+      "rank": 1,
+      "recall_at_5": 1,
+      "rr": 1.0,
+      "latency_ms": 0.5080029999930957
+    },
+    {
+      "mode": "tfidf",
+      "question": "Who handles password resets?",
+      "reference": "IT service desk",
+      "source": "demo_handbook.txt",
+      "section": "[IT help]",
+      "rank": 1,
+      "recall_at_5": 1,
+      "rr": 1.0,
+      "latency_ms": 0.4240480000134994
+    },
+    {
+      "mode": "tfidf",
+      "question": "When does registration open?",
+      "reference": "1 September",
+      "source": "demo_handbook.txt",
+      "section": "[Registration]",
+      "rank": 1,
+      "recall_at_5": 1,
+      "rr": 1.0,
+      "latency_ms": 0.4459200000042074
+    },
+    {
+      "mode": "tfidf",
+      "question": "What evidence is needed for extension?",
+      "reference": "supporting evidence",
+      "source": "demo_handbook.txt",
+      "section": "[Assessment]",
+      "rank": 1,
+      "recall_at_5": 1,
+      "rr": 1.0,
+      "latency_ms": 0.39913899996690816
+    },
+    {
+      "mode": "tfidf",
+      "question": "Who provides academic advising?",
+      "reference": "student services office",
+      "source": "demo_handbook.txt",
+      "section": "[Student support]",
+      "rank": 1,
+      "recall_at_5": 1,
+      "rr": 1.0,
+      "latency_ms": 0.3688449999685872
+    },
+    {
+      "mode": "hybrid",
+      "question": "When does the library close?",
+      "reference": "6 PM",
+      "source": "demo_handbook.txt",
+      "section": "[Library]",
+      "rank": 1,
+      "recall_at_5": 1,
+      "rr": 1.0,
+      "latency_ms": 0.5033269999898948
+    },
+    {
+      "mode": "hybrid",
+      "question": "What are the core computing modules?",
+      "reference": "Programming Fundamentals, Database Systems, Computer Networks and Software Engineering",
+      "source": "demo_handbook.txt",
+      "section": "[Computing]",
+      "rank": 1,
+      "recall_at_5": 1,
+      "rr": 1.0,
+      "latency_ms": 0.3984090000130891
+    },
+    {
+      "mode": "hybrid",
+      "question": "When do applications close?",
+      "reference": "30 June",
+      "source": "demo_handbook.txt",
+      "section": "[Admissions]",
+      "rank": 1,
+      "recall_at_5": 1,
+      "rr": 1.0,
+      "latency_ms": 0.429965999956039
+    },
+    {
+      "mode": "hybrid",
+      "question": "How do I pay tuition?",
+      "reference": "bank transfer",
+      "source": "demo_handbook.txt",
+      "section": "[Finance]",
+      "rank": 1,
+      "recall_at_5": 1,
+      "rr": 1.0,
+      "latency_ms": 0.6974280000235922
+    },
+    {
+      "mode": "hybrid",
+      "question": "Who handles password resets?",
+      "reference": "IT service desk",
+      "source": "demo_handbook.txt",
+      "section": "[IT help]",
+      "rank": 1,
+      "recall_at_5": 1,
+      "rr": 1.0,
+      "latency_ms": 0.6043890000455576
+    },
+    {
+      "mode": "hybrid",
+      "question": "When does registration open?",
+      "reference": "1 September",
+      "source": "demo_handbook.txt",
+      "section": "[Registration]",
+      "rank": 1,
+      "recall_at_5": 1,
+      "rr": 1.0,
+      "latency_ms": 0.3924789999700806
+    },
+    {
+      "mode": "hybrid",
+      "question": "What evidence is needed for extension?",
+      "reference": "supporting evidence",
+      "source": "demo_handbook.txt",
+      "section": "[Assessment]",
+      "rank": 1,
+      "recall_at_5": 1,
+      "rr": 1.0,
+      "latency_ms": 0.4630060000181402
+    },
+    {
+      "mode": "hybrid",
+      "question": "Who provides academic advising?",
+      "reference": "student services office",
+      "source": "demo_handbook.txt",
+      "section": "[Student support]",
+      "rank": 1,
+      "recall_at_5": 1,
+      "rr": 1.0,
+      "latency_ms": 0.38011100002677267
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+requests
+psutil
+pyautogui; platform_system == "Windows"
+pygetwindow; platform_system == "Windows"
+google-api-python-client
+google-auth-oauthlib
+scikit-learn
+numpy
+pymupdf

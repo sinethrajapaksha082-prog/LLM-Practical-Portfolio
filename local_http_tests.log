@@ -1,0 +1,14 @@
+test_abstention (__main__.LocalDemoTests.test_abstention) ... ok
+test_approval_and_event (__main__.LocalDemoTests.test_approval_and_event) ... ok
+test_calculator (__main__.LocalDemoTests.test_calculator) ... ok
+test_home (__main__.LocalDemoTests.test_home) ... ok
+test_invalid_tool (__main__.LocalDemoTests.test_invalid_tool) ... ok
+test_invalid_upload (__main__.LocalDemoTests.test_invalid_upload) ... ok
+test_upload (__main__.LocalDemoTests.test_upload) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.201s
+
+OK
+Actual sandbox HTTP response: {'status': 'ok', 'tool': 'create_event', 'result': {'backend': 'local sandbox', 'event_id': 1}}
+Actual multi-PDF HTTP response: [Library] The library opens Monday to Friday from 8 AM to 6 PM. [demo_academic.pdf, p. 2]

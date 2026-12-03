@@ -1,0 +1,8 @@
+scikit-learn
+numpy
+pymupdf
+streamlit
+requests
+langchain-ollama
+langchain-chroma
+chromadb

@@ -1,0 +1,12 @@
+{
+  "tfidf": {
+    "recall_at_5": 1,
+    "rr": 1.0,
+    "latency_ms": 0.4883702499896003
+  },
+  "hybrid": {
+    "recall_at_5": 1,
+    "rr": 1.0,
+    "latency_ms": 0.4836393750053958
+  }
+}

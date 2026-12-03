@@ -1,0 +1,15 @@
+test_calculation (__main__.TestTools.test_calculation) ... ok
+test_create (__main__.TestTools.test_create) ... ok
+test_date (__main__.TestTools.test_date) ... ok
+test_divzero (__main__.TestTools.test_divzero) ... ok
+test_memory (__main__.TestTools.test_memory) ... ok
+test_rag (__main__.TestTools.test_rag) ... ok
+test_search (__main__.TestTools.test_search) ... ok
+test_specs (__main__.TestTools.test_specs) ... ok
+test_traversal (__main__.TestTools.test_traversal) ... ok
+test_unsafe_expression (__main__.TestTools.test_unsafe_expression) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.762s
+
+OK

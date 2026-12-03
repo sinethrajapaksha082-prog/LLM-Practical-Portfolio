@@ -1,0 +1,17 @@
+Stories: 400 60 examples: ['the cat sat on the mat.', 'the dog ran in the park.', 'the cat saw the dog.']
+Mean characters: 23.0
+1 2 {'epoch': 1, 'train_loss': 2.8291831493377684, 'val_loss': 2.2725868701934813}
+1 2 {'epoch': 2, 'train_loss': 1.8263856808344523, 'val_loss': 1.5207674622535705}
+1 2 {'epoch': 3, 'train_loss': 1.2830071568489074, 'val_loss': 1.1542441725730896}
+the cathe ethe og man sat dog catheat.
+t og.
+the.
+the t og m c sa. dog t the.
+t.
+the t og rk.
+t.
+the dog s 
+2 4 {'epoch': 1, 'train_loss': 2.643296750386556, 'val_loss': 2.022230017185211}
+2 4 {'epoch': 2, 'train_loss': 1.57309543689092, 'val_loss': 1.2970754504203796}
+2 4 {'epoch': 3, 'train_loss': 1.0997753381729125, 'val_loss': 1.008806014060974}
+the cathe ie in iarn n satheat on dog pathe sathe rkathe t in. sathear e mathe the paw dog the t cat sathe 

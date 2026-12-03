@@ -1,0 +1,32 @@
+{
+  "mode": "smoke",
+  "device": "cpu",
+  "config": {
+    "vocab": 20,
+    "block": 32,
+    "dim": 32,
+    "heads": 4,
+    "layers": 2
+  },
+  "parameters": 19412,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 2.643296750386556,
+      "val_loss": 2.022230017185211
+    },
+    {
+      "epoch": 2,
+      "train_loss": 1.57309543689092,
+      "val_loss": 1.2970754504203796
+    },
+    {
+      "epoch": 3,
+      "train_loss": 1.0997753381729125,
+      "val_loss": 1.008806014060974
+    }
+  ],
+  "perplexity": 2.742324762299869,
+  "generated": "the cathe ie in iarn n satheat on dog pathe sathe rkathe t in. sathear e mathe the paw dog the t cat sathe ",
+  "seconds": 0.8095312289999868
+}

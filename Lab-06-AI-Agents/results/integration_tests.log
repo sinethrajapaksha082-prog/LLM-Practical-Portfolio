@@ -1,0 +1,16 @@
+test_approval (__main__.Integration.test_approval) ... ok
+test_bad_dates (__main__.Integration.test_bad_dates) ... ok
+test_calendar (__main__.Integration.test_calendar) ... ok
+test_document (__main__.Integration.test_document) ... ok
+test_mocked_llm_loop (__main__.Integration.test_mocked_llm_loop) ... ok
+test_no_real_email (__main__.Integration.test_no_real_email) ... ok
+test_outbox (__main__.Integration.test_outbox) ... ok
+test_persistence (__main__.Integration.test_persistence) ... ok
+test_rag (__main__.Integration.test_rag) ... ok
+test_records (__main__.Integration.test_records) ... ok
+test_unknown_tool (__main__.Integration.test_unknown_tool) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.981s
+
+OK

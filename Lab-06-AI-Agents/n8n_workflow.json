@@ -1,0 +1,51 @@
+{
+  "name": "Lab 06 Ollama connectivity starter",
+  "nodes": [
+    {
+      "id": "9908205b-fa85-4066-882d-87c9fc6fb18c",
+      "name": "Manual Trigger",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ],
+      "parameters": {}
+    },
+    {
+      "id": "3eedf1db-af2f-4957-ac50-de15cc394803",
+      "name": "Ask Local Ollama",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        260,
+        0
+      ],
+      "parameters": {
+        "method": "POST",
+        "url": "http://host.docker.internal:11434/api/chat",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "{\"model\": \"llama3.2:3b\", \"stream\": false, \"messages\": [{\"role\": \"user\", \"content\": \"Explain retrieval augmented generation in two sentences.\"}]}",
+        "options": {}
+      }
+    }
+  ],
+  "connections": {
+    "Manual Trigger": {
+      "main": [
+        [
+          {
+            "node": "Ask Local Ollama",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "active": false
+}

@@ -1,0 +1,32 @@
+{
+  "mode": "smoke",
+  "device": "cpu",
+  "config": {
+    "vocab": 20,
+    "block": 32,
+    "dim": 32,
+    "heads": 2,
+    "layers": 1
+  },
+  "parameters": 10868,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 2.8291831493377684,
+      "val_loss": 2.2725868701934813
+    },
+    {
+      "epoch": 2,
+      "train_loss": 1.8263856808344523,
+      "val_loss": 1.5207674622535705
+    },
+    {
+      "epoch": 3,
+      "train_loss": 1.2830071568489074,
+      "val_loss": 1.1542441725730896
+    }
+  ],
+  "perplexity": 3.1716253099668754,
+  "generated": "the cathe ethe og man sat dog catheat.\nt og.\nthe.\nthe t og m c sa. dog t the.\nt.\nthe t og rk.\nt.\nthe dog s ",
+  "seconds": 0.43458729899998616
+}

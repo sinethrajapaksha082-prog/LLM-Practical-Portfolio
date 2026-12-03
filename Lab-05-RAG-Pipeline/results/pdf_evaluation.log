@@ -1,0 +1,16 @@
+{
+  "baseline": {
+    "recall_at_5": 1,
+    "MRR": 1.0,
+    "answer_reference_match": 1,
+    "abstention_accuracy": 1,
+    "mean_latency_ms": 14.185382999978009
+  },
+  "hybrid": {
+    "recall_at_5": 1,
+    "MRR": 1.0,
+    "answer_reference_match": 1,
+    "abstention_accuracy": 1,
+    "mean_latency_ms": 4.484674818172607
+  }
+}
